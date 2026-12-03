@@ -7,13 +7,16 @@ import type { Testimonial } from "@prisma/client";
 
 import Subtitle from "../atoms/subtitle";
 import Description from "../atoms/description";
-import { useScreenWidth } from "../hooks/useScreenWidth";
 
-const TestimonyCard = ({ testimonial }: { testimonial: Testimonial }) => {
-  const screenWidth = useScreenWidth();
-
+const TestimonyCard = ({
+  testimonial,
+  screenWidth,
+}: {
+  testimonial: Testimonial;
+  screenWidth: number;
+}) => {
   return (
-    <div className="flex min-h-[303px] w-full cursor-pointer flex-col justify-between gap-16 rounded-xl border-4 border-double border-secondary bg-primary bg-opacity-10 bg-clip-padding p-3 backdrop-blur-sm backdrop-filter md:h-[388px] md:p-7">
+    <div className="flex h-[260px] w-full cursor-pointer flex-col justify-between gap-8 rounded-xl border-4 border-double border-secondary bg-secondary bg-opacity-10 bg-clip-padding px-5 py-3 text-secondary backdrop-blur-sm backdrop-filter transition-all duration-300 ease-out hover:-translate-y-2 hover:scale-105 hover:border-primary hover:bg-opacity-20 hover:shadow-[0_0_30px_rgba(3,169,244,0.45)] md:h-64 md:px-12 md:py-8">
       <p className={`text-justify text-sm md:text-base ${obviously.className}`}>
         {testimonial.testimony.toLowerCase()}
       </p>
@@ -27,9 +30,13 @@ const TestimonyCard = ({ testimonial }: { testimonial: Testimonial }) => {
           height={screenWidth < 770 ? 50 : 70}
         />
         <div className="flex flex-col">
-          <Link href={testimonial.social} target="_blank">
+          <Link
+            href={testimonial.social}
+            target="_blank"
+            rel="noopener noreferrer"
+          >
             <Subtitle
-              className="text-primary"
+              className="text-white"
               text={testimonial.name.toLowerCase()}
             />
           </Link>
