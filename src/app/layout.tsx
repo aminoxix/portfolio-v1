@@ -1,10 +1,11 @@
 import "~/styles/globals.css";
 
-import { cookies } from "next/headers";
 import { TRPCReactProvider } from "~/trpc/react";
 
-import Navbar from "./_components/organisms/navbar";
 import Footer from "./_components/organisms/footer";
+import Navbar from "./_components/organisms/navbar";
+
+import Providers from "./QueryProvider";
 
 export const metadata = {
   title: "aminos v1.0",
@@ -30,14 +31,16 @@ export default function RootLayout({
   return (
     <html lang="en">
       <body className="bg-black">
-        <div className="flex min-h-screen flex-col items-center justify-between gap-14 px-9 py-4 font-poppins md:gap-20 md:px-0">
-          <Navbar />
-          <div className="w-full md:w-[800px]">
-            <TRPCReactProvider cookies={cookies().toString()}>
-              {children}
-            </TRPCReactProvider>
+        <div className="mx-auto max-w-7xl">
+          <div className="flex min-h-screen grow flex-col items-center justify-between gap-14 overflow-hidden px-6 py-4 font-poppins md:gap-20">
+            <Navbar />
+            <div className="w-full md:w-[700px] lg:w-[800px]">
+              <TRPCReactProvider>{children}</TRPCReactProvider>
+            </div>
+            <Providers>
+              <Footer />
+            </Providers>
           </div>
-          <Footer />
         </div>
       </body>
     </html>
