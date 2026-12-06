@@ -70,6 +70,9 @@ export const metadata: Metadata = {
       "max-image-preview": "large",
     },
   },
+  other: {
+    "msvalidate.01": "5E2617311F8A9953A1B181DC06CF60E6",
+  },
 };
 
 export const viewport: Viewport = {
