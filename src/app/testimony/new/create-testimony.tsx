@@ -32,7 +32,6 @@ const CreateTestimony = () => {
   const [isHovering, setIsHovering] = useState(false);
   const [avatarURL, setAvatarURL] = useState<string>("");
   const [isUploading, setIsUploading] = useState<boolean>(false);
-  // const [testimony, setTestimony] = useState<Testimonial | null>(null);
 
   const { register, handleSubmit, watch, reset } = useForm<Testimonial>({
     mode: "onChange",
@@ -45,21 +44,8 @@ const CreateTestimony = () => {
       reset();
       setAvatarURL("");
       void router.push("/");
-      // console.log("testimony created successfully");
     },
   });
-
-  // const { mutate: getOne } = api.testimonial.getOne.useMutation({
-  //   onSuccess: (successor) => {
-  //     setTestimony(successor)
-  //   }
-  // })
-
-  // const { mutate: update } = api.testimonial.update.useMutation({
-  //   onSuccess: () => {
-  //     console.log("testimony updated successfully");
-  //   },
-  // });
 
   // Upload file using standard upload
   async function uploadAvatar(file: File, fileExt: string) {
