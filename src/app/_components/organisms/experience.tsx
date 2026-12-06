@@ -41,6 +41,7 @@ const Experience = () => {
 
   return (
     <div className="flex w-full flex-col items-center">
+      <h2 className="sr-only">Experience and community involvement</h2>
       <TsParticle toggleParticleOptions={toggleParticleOptions} />
 
       <div className="flex w-full flex-col items-center gap-12">

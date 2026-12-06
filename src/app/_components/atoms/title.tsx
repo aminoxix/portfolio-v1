@@ -1,11 +1,19 @@
 import React from "react";
 import { obviously } from "../lib/utils";
 
-const Title = ({ text, className }: { text: string; className?: string }) => {
+const Title = ({
+  text,
+  className,
+  as: Tag = "h2",
+}: {
+  text: string;
+  className?: string;
+  as?: "h1" | "h2" | "h3";
+}) => {
   return (
-    <p className={`text-2xl md:text-4xl ${obviously.className} ${className}`}>
+    <Tag className={`text-2xl md:text-4xl ${obviously.className} ${className}`}>
       {text}
-    </p>
+    </Tag>
   );
 };
 

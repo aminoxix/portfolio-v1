@@ -53,7 +53,7 @@ const Timeline = ({ toggleTimeline }: { toggleTimeline: boolean }) => {
                   }`}
                 >
                   <div className="flex flex-col">
-                    <Subtitle text={timeline.name} />
+                    <Subtitle as="h3" text={timeline.name} />
                     <Description text={timeline.description} />
                   </div>
                   <div className="flex items-center gap-2">

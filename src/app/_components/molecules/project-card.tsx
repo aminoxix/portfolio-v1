@@ -16,7 +16,7 @@ const ProjectCard = ({ repo }: { repo: PinnedRepo }) => {
       className="flex cursor-pointer flex-col justify-between gap-16 rounded-xl border-4 border-secondary bg-primary bg-opacity-10 bg-clip-padding p-3 backdrop-blur-sm backdrop-filter"
     >
       <div className="flex flex-col">
-        <Subtitle text={repo.name} />
+        <Subtitle as="h3" text={repo.name} />
         <Description text={repo.description} />
       </div>
       <div className="flex items-center gap-2">

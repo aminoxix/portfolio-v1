@@ -1,0 +1,16 @@
+# Anshumaan Kumar Prasad (aminos)
+
+> Frontend engineer and community builder. Currently Frontend Engineer II (Senior) at Intelxlabs Private Limited. Works across React/Next.js frontend architecture, Web3, frontend security, and automation.
+
+This is a personal developer portfolio: work history, open-source projects, and community involvement.
+
+## Pages
+
+- [Home](https://dev.iflyrich.space/): bio, pinned GitHub projects, work experience timeline, testimonials
+- [Submit a testimonial](https://dev.iflyrich.space/testimony/new): form to add a testimonial
+
+## Profiles
+
+- [GitHub](https://github.com/aminoxix)
+- [LinkedIn](https://linkedin.com/in/aminoxix)
+- [X / Twitter](https://twitter.com/aminoxix)

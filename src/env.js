@@ -17,6 +17,7 @@ export const env = createEnv({
     NODE_ENV: z
       .enum(["development", "test", "production"])
       .default("development"),
+    GITHUB_TOKEN: z.string(),
   },
 
   /**
@@ -27,7 +28,6 @@ export const env = createEnv({
   client: {
     // NEXT_PUBLIC_CLIENTVAR: z.string(),
     NEXT_PUBLIC_BUCKET_NAME: z.string(),
-    NEXT_PUBLIC_GITHUB_TOKEN: z.string(),
     NEXT_PUBLIC_SUPABASE_PROJECT_HOSTNAME: z.string(),
     NEXT_PUBLIC_SUPABASE_PROJECT_API_KEY: z.string(),
     NEXT_PUBLIC_EMAIL_SERVICE_BASE_URL: z.string(),
@@ -40,9 +40,9 @@ export const env = createEnv({
   runtimeEnv: {
     DATABASE_URL: process.env.DATABASE_URL,
     NODE_ENV: process.env.NODE_ENV,
+    GITHUB_TOKEN: process.env.GITHUB_TOKEN,
     // NEXT_PUBLIC_CLIENTVAR: process.env.NEXT_PUBLIC_CLIENTVAR,
     NEXT_PUBLIC_BUCKET_NAME: process.env.NEXT_PUBLIC_BUCKET_NAME,
-    NEXT_PUBLIC_GITHUB_TOKEN: process.env.NEXT_PUBLIC_GITHUB_TOKEN,
     NEXT_PUBLIC_SUPABASE_PROJECT_HOSTNAME:
       process.env.NEXT_PUBLIC_SUPABASE_PROJECT_HOSTNAME,
     NEXT_PUBLIC_SUPABASE_PROJECT_API_KEY:
