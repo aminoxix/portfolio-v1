@@ -7,7 +7,7 @@ export default {
     extend: {
       fontFamily: {
         sans: ["var(--font-sans)", ...fontFamily.sans],
-        poppins: ["Poppins"],
+        poppins: ["var(--font-poppins)", ...fontFamily.sans],
       },
       colors: {
         primary: "#03A9F4",

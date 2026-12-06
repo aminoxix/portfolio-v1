@@ -1,14 +1,9 @@
-"use client";
-
 import React from "react";
 import type { Testimonial } from "@prisma/client";
 import TestimonyCard from "./testimony-card";
 import Marquee from "./marquee";
-import { useScreenWidth } from "../hooks/useScreenWidth";
 
 const Carousel = ({ testimonials }: { testimonials: Testimonial[] }) => {
-  const screenWidth = useScreenWidth();
-
   return (
     <Marquee
       items={testimonials}
@@ -22,7 +17,7 @@ const Carousel = ({ testimonials }: { testimonials: Testimonial[] }) => {
           className="relative w-[280px] shrink-0 hover:z-10 md:w-[500px]"
           aria-hidden={isDuplicate}
         >
-          <TestimonyCard testimonial={testimonial} screenWidth={screenWidth} />
+          <TestimonyCard testimonial={testimonial} />
         </div>
       )}
     />

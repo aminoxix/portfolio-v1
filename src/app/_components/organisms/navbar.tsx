@@ -1,14 +1,9 @@
-"use client";
-
 import Image from "next/image";
 import Link from "next/link";
 
 import SharedBar from "../atoms/shared-bar";
-import { useScreenWidth } from "../hooks/useScreenWidth";
 
 const Navbar = () => {
-  const screenWidth = useScreenWidth();
-
   return (
     <div>
       <SharedBar containerClassName="md:w-[200px] w-[190px]">
@@ -19,11 +14,12 @@ const Navbar = () => {
         >
           <Image
             loading="eager"
-            className="cursor-pointer rounded-full"
+            className="h-[30px] w-[30px] shrink-0 cursor-pointer rounded-full md:h-[38px] md:w-[38px]"
             src={"/images/anshumaan.png"}
             alt="anshumaan_picture"
-            height={screenWidth < 770 ? 30 : 38}
-            width={screenWidth < 770 ? 30 : 38}
+            height={38}
+            width={38}
+            sizes="(min-width: 768px) 38px, 30px"
           />
           <p className="text-2xl font-semibold">aminoxix</p>
         </Link>
